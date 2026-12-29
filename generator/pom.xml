@@ -136,7 +136,7 @@
         <dependency>
             <groupId>net.codecrete.qrcodepress</groupId>
             <artifactId>qr-code-press</artifactId>
-            <version>0.10.0</version>
+            <version>1.0.0</version>
         </dependency>
         <dependency>
             <groupId>org.junit.platform</groupId>
